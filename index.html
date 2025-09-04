@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="icon" href="images/logo.svg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="images/logo.svg" alt="Pixio" class="logo">
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Shop</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Shop Standard</a></li>
+                                <li><a class="dropdown-item" href="#">Shop List</a></li>
+                                <li><a class="dropdown-item" href="#">Shop With Category</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Post Layout</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Pages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" id="accountLink">My Account</a>
+                        </li>
+                    </ul>
+                    
+                    <div class="navbar-actions">
+                        <!-- Language Toggle -->
+                        <div class="language-toggle">
+                            <button class="btn btn-outline-primary btn-sm" id="languageToggle">
+                                <i class="fas fa-globe"></i>
+                                <span id="currentLang" class="d-none d-md-inline">English</span>
+                            </button>
+                        </div>
+                        
+                        <!-- Dark Mode Toggle -->
+                        <div class="dark-mode-toggle">
+                            <button class="btn btn-outline-dark btn-sm" id="darkModeToggle">
+                                <i class="fas fa-moon" id="themeIcon"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Wishlist Button -->
+                        <a href="#" class="action-btn" title="Wishlist">
+                            <i class="fas fa-heart"></i>
+                            <span class="d-none d-lg-inline">Wishlist</span>
+                        </a>
+                        
+                        <!-- Cart Button -->
+                        <a href="#" class="action-btn cart-btn" data-bs-toggle="modal" data-bs-target="#cartModal" title="Shopping Cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge" id="cartBadge">0</span>
+                            <span class="d-none d-lg-inline">Cart</span>
+                        </a>
+                        
+                        <!-- User Account Button -->
+                        <a href="#" class="action-btn" id="accountBtn" data-bs-toggle="modal" data-bs-target="#accountModal" title="My Account">
+                            <i class="fas fa-user"></i>
+                            <span class="d-none d-lg-inline">Account</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Beautiful Woman Purple Sweater</h1>
+                        <div class="price-section">
+                            <span class="price-label">Price</span>
+                            <span class="price">$80.00</span>
+                        </div>
+                        <div class="hero-actions">
+                            <button class="btn btn-primary btn-add-cart">ADD TO CART</button>
+                            <button class="btn btn-outline-primary btn-view-detail">VIEW DETAIL</button>
+                        </div>
+                        <div class="collection-info">
+                            <div class="collection-badge">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="collection-text">
+                                <span class="collection-label">Summer Collection</span>
+                                <h3>TRENDY AND CLASSIC FOR THE NEW SEASON</h3>
+                            </div>
+                        </div>
+                        <a href="#" class="explore-btn">More Collection Explore</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="images/banner-media.png" alt="Beautiful Woman Purple Sweater" class="img-fluid">
+                        <div class="explore-circle">
+                            <span>EXPLORE MORE COLLECTION</span>
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="summer-text">SUMMER</div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="categories-grid">
+                        <div class="category-item">
+                            <img src="images/1.png" alt="Jacket">
+                            <h4>Jacket</h4>
+                        </div>
+                        <div class="category-item">
+                            <img src="images/2.png" alt="Shirt">
+                            <h4>Shirt</h4>
+                        </div>
+                        <div class="category-item">
+                            <img src="images/3.png" alt="Shorts">
+                            <h4>Shorts</h4>
+                        </div>
+                        <div class="category-item">
+                            <img src="images/5.png" alt="Shorts">
+                            <h4>Shorts</h4>
+                        </div>
+                        <div class="category-item">
+                            <img src="images/4.png" alt="T-shirt">
+                            <h4>T-shirt</h4>
+                        </div>
+                        <div class="category-item">
+                            <img src="images/5.png" alt="Blazer">
+                            <h4>Blazer</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="categories-info">
+                        <h2>Featured Categories</h2>
+                        <p>Discover the most trending products in Pixio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wardrobe Section -->
+    <section class="wardrobe-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="wardrobe-image">
+                        <img src="images/hero-product.jpg" alt="Woman Collection" class="img-fluid">
+                        <div class="collection-badge">Woman Collection</div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="wardrobe-content">
+                        <h2>Set Your Wardrobe With Our Amazing Selection!</h2>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the</p>
+                        <div class="wardrobe-collections">
+                            <div class="collection-item">
+                                <img src="images/child-fashion.jpg" alt="Child Fashion">
+                                <span>Child Fashion</span>
+                            </div>
+                            <div class="collection-item">
+                                <img src="images/great-saving.jpg" alt="Man Collection">
+                                <span>Man Collection</span>
+                                <div class="sale-badge">50% Sale</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Deals Section -->
+    <section class="flash-deals py-5">
+        <div class="container">
+            <div class="section-header">
+                <h2>⚡ Flash Deals</h2>
+                <div class="countdown-timer">
+                    <span class="timer-label">Ends in:</span>
+                    <div class="timer" id="countdown">
+                        <span class="timer-item">
+                            <span class="timer-number" id="hours">23</span>
+                            <span class="timer-label">Hours</span>
+                        </span>
+                        <span class="timer-item">
+                            <span class="timer-number" id="minutes">59</span>
+                            <span class="timer-label">Minutes</span>
+                        </span>
+                        <span class="timer-item">
+                            <span class="timer-number" id="seconds">59</span>
+                            <span class="timer-label">Seconds</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card flash-deal">
+                        <div class="product-image">
+                            <img src="images/product-1.jpg" alt="Cozy Knit Cardigan Sweater">
+                            <div class="product-badges">
+                                <span class="badge-flash">FLASH DEAL</span>
+                                <span class="badge-discount">70% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Cozy Knit Cardigan Sweater</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(128)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$24</span>
+                                <span class="original-price">$80</span>
+                                <span class="savings">Save $56</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card flash-deal">
+                        <div class="product-image">
+                            <img src="images/product-2.jpg" alt="Sophisticated Swagger Suit">
+                            <div class="product-badges">
+                                <span class="badge-flash">FLASH DEAL</span>
+                                <span class="badge-discount">60% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Sophisticated Swagger Suit</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(89)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$32</span>
+                                <span class="original-price">$80</span>
+                                <span class="savings">Save $48</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card flash-deal">
+                        <div class="product-image">
+                            <img src="images/product-3.jpg" alt="Classic Denim Skinny Jeans">
+                            <div class="product-badges">
+                                <span class="badge-flash">FLASH DEAL</span>
+                                <span class="badge-discount">50% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Classic Denim Skinny Jeans</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(256)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$40</span>
+                                <span class="original-price">$80</span>
+                                <span class="savings">Save $40</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card flash-deal">
+                        <div class="product-image">
+                            <img src="images/product-4.jpg" alt="Athletic Mesh Sports Leggings">
+                            <div class="product-badges">
+                                <span class="badge-flash">FLASH DEAL</span>
+                                <span class="badge-discount">65% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Athletic Mesh Sports Leggings</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(167)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$28</span>
+                                <span class="original-price">$80</span>
+                                <span class="savings">Save $52</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Most Popular Products -->
+    <section class="popular-products py-5">
+        <div class="container">
+            <div class="section-header">
+                <h2>Most Popular Products</h2>
+                <div class="filter-tabs">
+                    <button class="filter-btn active">ALL</button>
+                    <button class="filter-btn">Dresses</button>
+                    <button class="filter-btn">Tops</button>
+                    <button class="filter-btn">Outerwear</button>
+                    <button class="filter-btn">Jacket</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-1.jpg" alt="Cozy Knit Cardigan Sweater">
+                            <div class="product-badges">
+                                <span class="badge-discount">GET 20% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Cozy Knit Cardigan Sweater</h4>
+                            <div class="product-price">
+                                <span class="current-price">$80</span>
+                                <span class="original-price">$95</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-2.jpg" alt="Sophisticated Swagger Suit">
+                            <div class="product-badges">
+                                <span class="badge-discount">GET 20% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Sophisticated Swagger Suit</h4>
+                            <div class="product-price">
+                                <span class="current-price">$80</span>
+                                <span class="original-price">$95</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-3.jpg" alt="Classic Denim Skinny Jeans">
+                            <div class="product-badges">
+                                <span class="badge-discount">GET 20% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Classic Denim Skinny Jeans</h4>
+                            <div class="product-price">
+                                <span class="current-price">$80</span>
+                                <span class="original-price">$95</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-4.jpg" alt="Athletic Mesh Sports Leggings">
+                            <div class="product-badges">
+                                <span class="badge-discount">GET 20% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Athletic Mesh Sports Leggings</h4>
+                            <div class="product-price">
+                                <span class="current-price">$80</span>
+                                <span class="original-price">$95</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Additional Products -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-1.jpg" alt="Elegant Evening Dress">
+                            <div class="product-badges">
+                                <span class="badge-new">NEW</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Elegant Evening Dress</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(92)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$120</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-2.jpg" alt="Casual Summer Shirt">
+                            <div class="product-badges">
+                                <span class="badge-sale">SALE</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Casual Summer Shirt</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(73)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$45</span>
+                                <span class="original-price">$60</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-3.jpg" alt="Winter Wool Coat">
+                            <div class="product-badges">
+                                <span class="badge-hot">HOT</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Winter Wool Coat</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(201)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$150</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product-4.jpg" alt="Designer Handbag">
+                            <div class="product-badges">
+                                <span class="badge-luxury">LUXURY</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn-wishlist"><i class="fas fa-heart"></i></button>
+                                <button class="btn-cart"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h4>Designer Handbag</h4>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$200</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button class="btn btn-outline-primary btn-lg">View All Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summer Collection Banners -->
+    <section class="summer-banners py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="banner-card">
+                        <div class="banner-content">
+                            <span class="banner-label">Sale Up to 50% Off</span>
+                            <h3>SUMMER 2024</h3>
+                            <button class="btn btn-primary">Shop Now</button>
+                        </div>
+                        <div class="banner-image">
+                            <img src="images/summer-banner-1.jpg" alt="Summer 2024">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="banner-card">
+                        <div class="banner-content">
+                            <span class="banner-label">Sale Up to 50% Off</span>
+                            <h3>COLLECTION</h3>
+                            <button class="btn btn-primary">Shop Now</button>
+                        </div>
+                        <div class="banner-image">
+                            <img src="images/hero-product.jpg" alt="New Summer Collection">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Great Saving Section -->
+    <section class="great-saving py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="saving-content">
+                        <h2>Great Saving On Everyday Essentials</h2>
+                        <p>Up To 60% Off + Up To $107 Cashback</p>
+                        <button class="btn btn-primary">SEE ALL</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="saving-image">
+                        <img src="images/great-saving.jpg" alt="Great Saving" class="img-fluid">
+                        <div class="saving-text">GREAT SAVING</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="customer-reviews py-5">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>What Our Customers Say</h2>
+                <p>Read reviews from our satisfied customers</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="images/product-1.jpg" alt="Customer" class="reviewer-avatar">
+                                <div class="reviewer-details">
+                                    <h5>Sarah Johnson</h5>
+                                    <div class="review-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <p>"Amazing quality and fast shipping! The cardigan is exactly as described and fits perfectly. Will definitely order again!"</p>
+                        </div>
+                        <div class="review-footer">
+                            <span class="review-date">2 days ago</span>
+                            <span class="review-helpful">
+                                <i class="fas fa-thumbs-up"></i> 12 helpful
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="images/product-2.jpg" alt="Customer" class="reviewer-avatar">
+                                <div class="reviewer-details">
+                                    <h5>Michael Chen</h5>
+                                    <div class="review-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <p>"Great suit for business meetings. The material is high quality and the fit is excellent. Highly recommended!"</p>
+                        </div>
+                        <div class="review-footer">
+                            <span class="review-date">1 week ago</span>
+                            <span class="review-helpful">
+                                <i class="fas fa-thumbs-up"></i> 8 helpful
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="images/product-3.jpg" alt="Customer" class="reviewer-avatar">
+                                <div class="reviewer-details">
+                                    <h5>Emily Davis</h5>
+                                    <div class="review-rating">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <p>"Perfect jeans! Comfortable and stylish. The sizing was accurate and the delivery was super fast. Love this store!"</p>
+                        </div>
+                        <div class="review-footer">
+                            <span class="review-date">3 days ago</span>
+                            <span class="review-helpful">
+                                <i class="fas fa-thumbs-up"></i> 15 helpful
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="newsletter-content">
+                        <h2>Stay Updated with Our Latest Offers</h2>
+                        <p>Subscribe to our newsletter and get 10% off your first order plus exclusive access to flash sales!</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="newsletter-form-large">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Enter your email address">
+                            <button class="btn btn-primary" type="button">Subscribe</button>
+                        </div>
+                        <div class="newsletter-benefits">
+                            <div class="benefit-item">
+                                <i class="fas fa-check"></i>
+                                <span>10% off first order</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-check"></i>
+                                <span>Exclusive flash sales</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-check"></i>
+                                <span>New arrivals notifications</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mb-4">
+                    <div class="footer-brand">
+                        <img src="images/logo.svg" alt="Pixio" class="footer-logo">
+                        <div class="footer-contact">
+                            <p><strong>Address:</strong> 451 Wall Street, UK, London</p>
+                            <p><strong>E-mail:</strong> example@info.com</p>
+                            <p><strong>Phone:</strong> (064) 332-1233</p>
+                        </div>
+                        <div class="newsletter">
+                            <h5>Subscribe To Our Newsletter</h5>
+                            <div class="newsletter-form">
+                                <input type="email" placeholder="Your Email Address" class="form-control">
+                                <button class="btn btn-primary">Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <div class="footer-section">
+                        <h5>Recent Posts</h5>
+                        <div class="recent-posts">
+                            <div class="post-item">
+                                <div class="post-info">
+                                    <h6>Cozy Knit Cardigan Sweater</h6>
+                                    <span>July 23, 2024</span>
+                                </div>
+                            </div>
+                            <div class="post-item">
+                                <div class="post-info">
+                                    <h6>Sophisticated Swagger Suit</h6>
+                                    <span>July 23, 2024</span>
+                                </div>
+                            </div>
+                            <div class="post-item">
+                                <div class="post-info">
+                                    <h6>Athletic Mesh Sports Leggings</h6>
+                                    <span>July 23, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <div class="footer-section">
+                        <h5>Our Stores</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">New York</a></li>
+                            <li><a href="#">London</a></li>
+                            <li><a href="#">Edinburgh</a></li>
+                            <li><a href="#">Los Angeles</a></li>
+                            <li><a href="#">Chicago</a></li>
+                            <li><a href="#">Las Vegas</a></li>
+                        </ul>
+                        <h5>Useful Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Returns</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Latest News</a></li>
+                            <li><a href="#">Our Sitemap</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <div class="footer-section">
+                        <h5>Footer Menu</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Instagram Profile</a></li>
+                            <li><a href="#">New Collection</a></li>
+                            <li><a href="#">Woman Dress</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Latest News</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login</h5>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="password" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">
+                                Remember Me
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Login</button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p>Don't have an account? <a href="#" id="showRegister">Create New Account</a></p>
+                    </div>
+                    <div class="text-center mt-3">
+                        <div class="divider">
+                            <span>OR</span>
+                        </div>
+                        <button class="btn btn-outline-danger w-100 mt-3" id="googleLoginBtn">
+                            <i class="fab fa-google me-2"></i>Login with Google
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registerModalLabel">Create Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="registerForm">
+                        <div class="mb-3">
+                            <label for="regName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="regName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="regEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="regEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="regPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="regPassword" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="regConfirmPassword" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="regConfirmPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Create Account</button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p>Already have an account? <a href="#" id="showLogin">Login</a></p>
+                    </div>
+                    <div class="text-center mt-3">
+                        <div class="divider">
+                            <span>OR</span>
+                        </div>
+                        <button class="btn btn-outline-danger w-100 mt-3" id="googleRegisterBtn">
+                            <i class="fab fa-google me-2"></i>Register with Google
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Modal -->
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="cartModalLabel">Shopping Cart</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="cartItems">
+                        <!-- Cart items will be dynamically added here -->
+                    </div>
+                    <div class="cart-summary">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h6>Total:</h6>
+                            <h5 id="cartTotal">$0.00</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Continue Shopping</button>
+                    <button type="button" class="btn btn-primary" id="checkoutBtn" data-bs-toggle="modal" data-bs-target="#checkoutModal">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="checkoutModalLabel">Checkout</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <!-- Order Summary -->
+                        <div class="col-lg-4 mb-4">
+                            <div class="checkout-summary">
+                                <h6>Order Summary</h6>
+                                <div id="checkoutItems">
+                                    <!-- Items will be populated here -->
+                                </div>
+                                <div class="checkout-total">
+                                    <div class="d-flex justify-content-between">
+                                        <span>Subtotal:</span>
+                                        <span id="checkoutSubtotal">$0.00</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <span>Shipping:</span>
+                                        <span id="checkoutShipping">$10.00</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between">
+                                        <span>Tax:</span>
+                                        <span id="checkoutTax">$0.00</span>
+                                    </div>
+                                    <hr>
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Total:</strong>
+                                        <strong id="checkoutTotal">$0.00</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Payment Methods -->
+                        <div class="col-lg-8">
+                            <div class="checkout-payment">
+                                <h6>Payment Methods</h6>
+                                <div class="payment-methods">
+                                    <div class="payment-method" data-method="visa">
+                                        <input type="radio" name="payment" id="visa" value="visa">
+                                        <label for="visa" class="payment-option">
+                                            <div class="payment-logo">
+                                                <i class="fab fa-cc-visa"></i>
+                                            </div>
+                                            <div class="payment-info">
+                                                <h6>Visa Card</h6>
+                                                <p>Pay with your Visa card</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-method" data-method="mastercard">
+                                        <input type="radio" name="payment" id="mastercard" value="mastercard">
+                                        <label for="mastercard" class="payment-option">
+                                            <div class="payment-logo">
+                                                <i class="fab fa-cc-mastercard"></i>
+                                            </div>
+                                            <div class="payment-info">
+                                                <h6>Mastercard</h6>
+                                                <p>Pay with your Mastercard</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-method" data-method="paypal">
+                                        <input type="radio" name="payment" id="paypal" value="paypal">
+                                        <label for="paypal" class="payment-option">
+                                            <div class="payment-logo">
+                                                <i class="fab fa-cc-paypal"></i>
+                                            </div>
+                                            <div class="payment-info">
+                                                <h6>PayPal</h6>
+                                                <p>Pay with your PayPal account</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-method" data-method="apple">
+                                        <input type="radio" name="payment" id="apple" value="apple">
+                                        <label for="apple" class="payment-option">
+                                            <div class="payment-logo">
+                                                <i class="fab fa-cc-apple-pay"></i>
+                                            </div>
+                                            <div class="payment-info">
+                                                <h6>Apple Pay</h6>
+                                                <p>Pay with Apple Pay</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-method" data-method="google">
+                                        <input type="radio" name="payment" id="google" value="google">
+                                        <label for="google" class="payment-option">
+                                            <div class="payment-logo">
+                                                <i class="fab fa-google-pay"></i>
+                                            </div>
+                                            <div class="payment-info">
+                                                <h6>Google Pay</h6>
+                                                <p>Pay with Google Pay</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-method" data-method="cash">
+                                        <input type="radio" name="payment" id="cash" value="cash">
+                                        <label for="cash" class="payment-option">
+                                            <div class="payment-logo">
+                                                <i class="fas fa-money-bill-wave"></i>
+                                            </div>
+                                            <div class="payment-info">
+                                                <h6>Cash on Delivery</h6>
+                                                <p>Pay when you receive your order</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="payment-method" data-method="bank">
+                                        <input type="radio" name="payment" id="bank" value="bank">
+                                        <label for="bank" class="payment-option">
+                                            <div class="payment-logo">
+                                                <i class="fas fa-university"></i>
+                                            </div>
+                                            <div class="payment-info">
+                                                <h6>Bank Transfer</h6>
+                                                <p>Direct bank transfer</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <!-- Payment Form -->
+                                <div class="payment-form mt-4" id="paymentForm">
+                                    <h6>Payment Details</h6>
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="cardNumber" class="form-label">Card Number</label>
+                                            <input type="text" class="form-control" id="cardNumber" placeholder="1234 5678 9012 3456">
+                                        </div>
+                                        <div class="col-md-3 mb-3">
+                                            <label for="expiryDate" class="form-label">Expiry Date</label>
+                                            <input type="text" class="form-control" id="expiryDate" placeholder="MM/YY">
+                                        </div>
+                                        <div class="col-md-3 mb-3">
+                                            <label for="cvv" class="form-label">CVV</label>
+                                            <input type="text" class="form-control" id="cvv" placeholder="123">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="cardName" class="form-label">Cardholder Name</label>
+                                        <input type="text" class="form-control" id="cardName" placeholder="John Doe">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" id="confirmPayment">Complete Payment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Account Modal -->
+    <div class="modal fade" id="accountModal" tabindex="-1" aria-labelledby="accountModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="accountModalLabel">My Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Login/Register Tabs -->
+                    <ul class="nav nav-tabs" id="accountTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-tab-pane" type="button" role="tab">
+                                <i class="fas fa-sign-in-alt me-2"></i>Login
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register-tab-pane" type="button" role="tab">
+                                <i class="fas fa-user-plus me-2"></i>Register
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation" id="profile-tab-container" style="display: none;">
+                            <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab">
+                                <i class="fas fa-user me-2"></i>Profile
+                            </button>
+                        </li>
+                    </ul>
+                    
+                    <div class="tab-content" id="accountTabContent">
+                        <!-- Login Tab -->
+                        <div class="tab-pane fade show active" id="login-tab-pane" role="tabpanel">
+                            <div class="account-form">
+                                <form id="accountLoginForm">
+                                    <div class="mb-3">
+                                        <label for="accountEmail" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="accountEmail" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="accountPassword" class="form-label">Password</label>
+                                        <input type="password" class="form-control" id="accountPassword" required>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="accountRememberMe">
+                                        <label class="form-check-label" for="accountRememberMe">
+                                            Remember Me
+                                        </label>
+                                    </div>
+                                    <div class="mb-3">
+                                        <a href="#" class="text-decoration-none" id="forgotPasswordLink">Forgot Password?</a>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100 mb-3">Login</button>
+                                </form>
+                                
+                                <div class="text-center">
+                                    <div class="divider">
+                                        <span>OR</span>
+                                    </div>
+                                    <button class="btn btn-outline-danger w-100" id="accountGoogleLoginBtn">
+                                        <i class="fab fa-google me-2"></i>Login with Google
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Register Tab -->
+                        <div class="tab-pane fade" id="register-tab-pane" role="tabpanel">
+                            <div class="account-form">
+                                <form id="accountRegisterForm">
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="accountFirstName" class="form-label">First Name</label>
+                                            <input type="text" class="form-control" id="accountFirstName" required>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="accountLastName" class="form-label">Last Name</label>
+                                            <input type="text" class="form-control" id="accountLastName" required>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="accountRegEmail" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="accountRegEmail" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="accountRegPassword" class="form-label">Password</label>
+                                        <input type="password" class="form-control" id="accountRegPassword" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="accountConfirmPassword" class="form-label">Confirm Password</label>
+                                        <input type="password" class="form-control" id="accountConfirmPassword" required>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="accountTerms" required>
+                                        <label class="form-check-label" for="accountTerms">
+                                            I agree to the <a href="#" class="text-decoration-none">Terms & Conditions</a>
+                                        </label>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100 mb-3">Create Account</button>
+                                </form>
+                                
+                                <div class="text-center">
+                                    <div class="divider">
+                                        <span>OR</span>
+                                    </div>
+                                    <button class="btn btn-outline-danger w-100" id="accountGoogleRegisterBtn">
+                                        <i class="fab fa-google me-2"></i>Register with Google
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Profile Tab -->
+                        <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel">
+                            <div class="user-profile">
+                                <div class="profile-header text-center mb-4">
+                                    <div class="profile-avatar">
+                                        <img src="images/product-1.jpg" alt="Profile" id="profileAvatar" class="rounded-circle">
+                                        <button class="btn btn-sm btn-outline-primary" id="changeAvatarBtn">
+                                            <i class="fas fa-camera"></i>
+                                        </button>
+                                        <input type="file" id="avatarUpload" accept="image/*" style="display: none;">
+                                    </div>
+                                    <h5 id="profileName">John Doe</h5>
+                                    <p class="text-muted" id="profileEmail">john.doe@example.com</p>
+                                </div>
+                                
+                                <div class="profile-menu">
+                                    <div class="profile-menu-item" data-section="orders">
+                                        <i class="fas fa-shopping-bag"></i>
+                                        <span>My Orders</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="profile-menu-item" data-section="wishlist">
+                                        <i class="fas fa-heart"></i>
+                                        <span>Wishlist</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="profile-menu-item" data-section="addresses">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Addresses</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="profile-menu-item" data-section="settings">
+                                        <i class="fas fa-cog"></i>
+                                        <span>Settings</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                    <div class="profile-menu-item" data-section="logout">
+                                        <i class="fas fa-sign-out-alt"></i>
+                                        <span>Logout</span>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
